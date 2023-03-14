@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0K0OUF67/Eck52kATLqO32Ry7LwRXGpZeAwlajZhnplLHE0f5rD5j4eAjNzQMvX8P/RpzFvP/uwffYUkxnc4Mw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Jason\\OneDrive\\Colleg\\Game Programming\\Midterm\\IncPuzzleBobble\\IncPuzzleBobble\\IncPuzzleBobble.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Jason\\.nuget\\packages\\monogame.content.builder.task\\3.8.1.303\\monogame.content.builder.task.3.8.1.303.nupkg.sha512",
+    "C:\\Users\\Jason\\.nuget\\packages\\monogame.framework.desktopgl\\3.8.1.303\\monogame.framework.desktopgl.3.8.1.303.nupkg.sha512"
+  ],
+  "logs": []
+}
