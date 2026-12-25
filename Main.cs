@@ -25,7 +25,7 @@ namespace IncPuzzleBobble
             _graphics.SynchronizeWithVerticalRetrace = false;
             Window.Position = new Point((GraphicsAdapter.DefaultAdapter.CurrentDisplayMode.Width / 2) - (_graphics.PreferredBackBufferWidth / 2)
                 , (GraphicsAdapter.DefaultAdapter.CurrentDisplayMode.Height / 2) - (_graphics.PreferredBackBufferHeight / 2));
-            _graphics.ToggleFullScreen();
+            //_graphics.ToggleFullScreen();
             _graphics.ApplyChanges();
 
             base.Initialize();

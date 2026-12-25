@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/samsung_ringtone.mp3</SourceFile>
+  <SourceTime>2026-12-25T19:13:02.5332475+07:00</SourceTime>
+  <DestFile>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/bin/DesktopGL/Content/Audios/samsung_ringtone.xnb</DestFile>
+  <DestTime>2026-12-25T19:21:46.3186522+07:00</DestTime>
+  <Importer>Mp3Importer</Importer>
+  <ImporterTime>2022-07-26T18:44:56+07:00</ImporterTime>
+  <Processor>SongProcessor</Processor>
+  <ProcessorTime>2022-07-26T18:44:56+07:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput>
+    <string>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/bin/DesktopGL/Content/Audios/samsung_ringtone.ogg</string>
+  </BuildOutput>
+</PipelineBuildEvent>

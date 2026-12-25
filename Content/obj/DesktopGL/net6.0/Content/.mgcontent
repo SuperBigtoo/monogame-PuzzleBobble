@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/bow_shoot.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/IncSound/A_plus_Plss.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/IncSound/ChocoShoot.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/IncSound/die.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/IncSound/GoodJobBoi.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/IncSound/WannaTravel.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/IncSound/WinForSure.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/minecraft_click.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/Minecraft_GlassBreak.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/pop-cat-original.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/samsung_ringtone.mp3</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/Soviet March.mp3</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/StoneBreakingPlacing_1.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/StoneBreakingPlacing_2.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/StoneBreakingPlacing_3.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Audios/StoneBreakingPlacing_4.wav</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/Font/GameFont.spritefont</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/Black.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/bobble.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/Ceiling.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/chocoBoom.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/Egg_bubble.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/GameOver.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/GameWin.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/IncBoi.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/IncGun.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/IncGun_top.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/PlayScreen/PlayBG.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/SplashScreen/IEB_Logo.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/SplashScreen/SplashBG.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/SplashScreen/start.png</File>
+    <File>C:/Users/Jason/source/repos/SuperBigtoo/monogame-PuzzleBobble/Content/WakeUp.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
