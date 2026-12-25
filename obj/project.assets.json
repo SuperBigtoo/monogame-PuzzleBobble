@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net6.0": {
       "MonoGame.Content.Builder.Task/3.8.1.303": {
@@ -108,11 +108,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Jason\\OneDrive\\Colleg\\Game Programming\\Midterm\\IncPuzzleBobble\\IncPuzzleBobble\\IncPuzzleBobble.csproj",
+      "projectUniqueName": "C:\\Users\\Jason\\source\\repos\\SuperBigtoo\\monogame-PuzzleBobble\\IncPuzzleBobble.csproj",
       "projectName": "IncPuzzleBobble",
-      "projectPath": "C:\\Users\\Jason\\OneDrive\\Colleg\\Game Programming\\Midterm\\IncPuzzleBobble\\IncPuzzleBobble\\IncPuzzleBobble.csproj",
+      "projectPath": "C:\\Users\\Jason\\source\\repos\\SuperBigtoo\\monogame-PuzzleBobble\\IncPuzzleBobble.csproj",
       "packagesPath": "C:\\Users\\Jason\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Jason\\OneDrive\\Colleg\\Game Programming\\Midterm\\IncPuzzleBobble\\IncPuzzleBobble\\obj\\",
+      "outputPath": "C:\\Users\\Jason\\source\\repos\\SuperBigtoo\\monogame-PuzzleBobble\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -132,6 +132,7 @@
       },
       "frameworks": {
         "net6.0": {
+          "framework": "net6.0",
           "targetAlias": "net6.0",
           "projectReferences": {}
         }
@@ -140,10 +141,17 @@
         "warnAsError": [
           "NU1605"
         ]
-      }
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
       "net6.0": {
+        "framework": "net6.0",
         "targetAlias": "net6.0",
         "dependencies": {
           "MonoGame.Content.Builder.Task": {
@@ -166,12 +174,30 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[6.0.36, 6.0.36]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.NETCore.App": {
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.202\\RuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101\\RuntimeIdentifierGraph.json"
       }
     }
   }
